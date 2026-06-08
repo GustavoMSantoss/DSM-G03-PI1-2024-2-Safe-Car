@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeCar - Histórico de Manutenções</title>
+    <link rel="stylesheet" href="styles/historico.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <img src="Logo\13.png" alt="SafeCar" class="logo-img">
+        </div>
+        <div>
+            <a href="parts.html"><i class="fas fa-tools"></i> Peças</a>
+            <a href="vehicles.html"><i class="fas fa-car"></i> Veículos</a>
+            <a href="historico.html"><i class="fas fa-history"></i> Histórico</a>
+        </div>
+
+        <div class="user-menu">
+            <a href="#"><i class="fas fa-user"></i> Meu Perfil</a>
+            <a href="index.html" class="logout-btn"><i class="fas fa-sign-out-alt"></i>Sair</a>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="main-content">
+        <div class="page-header">
+            <h1>Histórico de Manutenções</h1>
+            <div class="status-badge status-completed">
+                Total de Manutenções: 12
+            </div>
+        </div>
+
+        <div class="filters">
+            <input type="text" class="filter-input" placeholder="Buscar por peça...">
+            <select class="filter-select">
+                <option value="">Todos os Status</option>
+                <option value="concluída">Concluída</option>
+                <option value="em manutenção">Em manutenção</option>
+                <option value="agendada">Agendada</option>
+            </select>
+            <input type="date" class="filter-input">
+        </div>
+
+        <div class="maintenance-grid">
+            <!-- Card de manutenção 1 -->
+            <div class="maintenance-card">
+                <h3>
+                    <i class="fas fa-cog"></i>
+                    Troca de Óleo
+                </h3>
+                <div class="maintenance-info">
+                    <p><i class="fas fa-calendar"></i> Data: 15/03/2024</p>
+                    <p><i class="fas fa-tools"></i> Peça: Óleo do Motor</p>
+                    <p><i class="fas fa-dollar-sign"></i> Custo: R$ 250,00</p>
+                    <p><i class="fas fa-clock"></i> Próxima troca: 15/09/2024</p>
+                </div>
+                <span class="status-badge status-completed">Concluída</span>
+                <a href="#" class="details-btn">Ver Detalhes</a>
+            </div>
+
+            <!-- Card de manutenção 2 -->
+            <div class="maintenance-card">
+                <h3>
+                    <i class="fas fa-cog"></i>
+                    Troca de Pastilhas de Freio
+                </h3>
+                <div class="maintenance-info">
+                    <p><i class="fas fa-calendar"></i> Data: 20/03/2024</p>
+                    <p><i class="fas fa-tools"></i> Peça: Pastilhas de Freio</p>
+                    <p><i class="fas fa-dollar-sign"></i> Custo: R$ 180,00</p>
+                    <p><i class="fas fa-clock"></i> Próxima troca: 20/09/2024</p>
+                </div>
+                <span class="status-badge status-scheduled">Agendada</span>
+                <a href="#" class="details-btn">Ver Detalhes</a>
+            </div>
+        </div>
+    </main>
+    <div id="message" class="message"></div>
+    <div id="detailsModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Detalhes da Manutenção</h2>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Todos os direitos reservados &copy; 2024 SafeCar</p>
+    </footer>
+    <script src="Scripts/historico.js"></script>
+</body>
+</html>

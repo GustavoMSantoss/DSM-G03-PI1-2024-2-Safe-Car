@@ -1,0 +1,252 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Garante que o body ocupe toda a altura da tela */
+    background-color: #e6c598; 
+    color: #000;
+    line-height: 1.6;
+}
+
+/**menu**/
+
+/* Navbar */
+.navbar {
+    background-color: #1e1e1e;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    position: sticky;
+}
+
+/* Logo */
+.logo i {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem; 
+}
+
+.logo-img {
+    height: 60px; /* Ajuste a altura conforme necessário */
+    width: auto; /* Mantém a proporção da imagem */
+}
+
+/* Navigation Menu */
+.navbar div {
+    display: flex;
+    gap: 1rem;
+}
+
+.navbar div a {
+    text-decoration: none;
+    color: #e6c598;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+.navbar div a:hover,
+.navbar div a.active {
+    background-color: #e8d5b7;
+    color: #1e1e1e;
+}
+
+/* User Menu */
+.user-menu {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.user-menu a {
+    text-decoration: none;
+    color: #e6c598;
+    transition: color 0.3s;
+}
+
+.logout-btn {
+    background-color: #e8d5b7;
+    color: #000;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    transition: background-color 0.3s;
+}
+
+.logout-btn:hover {
+    background-color: #1e1e1e;
+}
+
+/**fim do menu**/
+
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    display: flex;
+    justify-content: center;
+}
+
+.register-container {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 600px;
+}
+
+.register-container h1 {
+    text-align: center;
+    margin-bottom: 0.5rem;
+    color: #000;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.input-with-icon {
+    position: relative;
+}
+
+.input-with-icon i {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #666;
+}
+
+.form-group label {
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group input:not([type="checkbox"]) {
+    padding: 0.8rem;
+    padding-left: 2.5rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    width: 100%;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #000;
+}
+
+.terms {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.terms label {
+    font-weight: normal;
+    font-size: 0.9rem;
+}
+
+.terms a {
+    color: #000;
+    text-decoration: none;
+}
+
+.terms a:hover {
+    text-decoration: underline;
+}
+
+.register-btn {
+    background-color: #000;
+    color: #fff;
+    padding: 1rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.register-btn:hover {
+    background-color: #333;
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+}
+
+.login-link a {
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .register-container {
+        margin: 1rem;
+        padding: 1.5rem;
+    }
+}
+
+/* Footer */
+.footer {
+    background-color: #1e1e1e;
+    color: #e8d5b7;
+    text-align: center;
+    padding: 1rem;
+    position: relative;
+    width: 100%;
+}
